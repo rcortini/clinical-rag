@@ -1,0 +1,58 @@
+{
+  "source_type": "clinicaltrials",
+  "source_id": "NCT03334396",
+  "raw": {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT03334396",
+        "briefTitle": "Study of Dupilumab in Adolescents With Moderate-to-Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+        "overallStatus": "COMPLETED",
+        "primaryCompletionDateStruct": {"date": "2019-02-20", "type": "ACTUAL"}
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": ["PHASE3"],
+        "enrollmentInfo": {"count": 251, "type": "ACTUAL"}
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {"name": "Regeneron Pharmaceuticals", "class": "INDUSTRY"}
+      },
+      "descriptionModule": {
+        "briefSummary": "Phase 3 study of dupilumab in adolescents (12–17 years) with moderate-to-severe atopic dermatitis."
+      },
+      "armsInterventionsModule": {
+        "interventions": [
+          {
+            "type": "BIOLOGICAL",
+            "name": "Dupilumab",
+            "description": "200 mg or 300 mg Q2W depending on body weight.",
+            "armGroupLabels": ["Dupilumab"]
+          },
+          {
+            "type": "OTHER",
+            "name": "Placebo",
+            "description": "Matching placebo Q2W.",
+            "armGroupLabels": ["Placebo"]
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n  * Adolescents 12–17 years of age\n  * Moderate-to-severe AD (IGA ≥3, EASI ≥16)\n\nExclusion Criteria:\n\n  * Active systemic infection\n  * Prior biologic use for AD",
+        "sex": "ALL",
+        "minimumAge": "12 Years",
+        "maximumAge": "17 Years"
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Proportion of Participants With IGA 0 or 1 at Week 16",
+            "timeFrame": "Week 16"
+          }
+        ],
+        "secondaryOutcomes": []
+      }
+    }
+  }
+}

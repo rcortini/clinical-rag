@@ -1,0 +1,12 @@
+{
+  "source_type": "pubmed",
+  "source_id": "35989428",
+  "raw": {
+    "pmid": "35989428",
+    "title": "Dupilumab in atopic dermatitis: a systematic review and meta-analysis of randomised controlled trials",
+    "abstract": "BACKGROUND: Atopic dermatitis is a chronic relapsing inflammatory skin condition with significant impact on quality of life. METHODS: We conducted a systematic review and meta-analysis of randomised controlled trials of dupilumab in adults with moderate-to-severe atopic dermatitis. RESULTS: Dupilumab 300 mg Q2W achieved IGA 0/1 in 38% versus 10% placebo (RR 3.8, 95% CI 2.9–5.0) and EASI-75 in 51% versus 15% placebo. Dupilumab was associated with increased conjunctivitis (OR 2.1) but lower rates of serious adverse events versus placebo. CONCLUSIONS: Dupilumab is efficacious and well-tolerated for moderate-to-severe atopic dermatitis with a consistent benefit–risk profile.",
+    "journal": "Experimental Dermatology",
+    "year": "2022",
+    "authors": ["John A Smith", "Jane B Doe", "Robert C Johnson"]
+  }
+}

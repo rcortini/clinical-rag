@@ -1,0 +1,110 @@
+{
+  "source_type": "clinicaltrials",
+  "source_id": "NCT04345367",
+  "raw": {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT04345367",
+        "briefTitle": "Study of Dupilumab in Adults With Moderate-to-Severe Atopic Dermatitis",
+        "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Investigate the Efficacy and Safety of Dupilumab in Adult Patients With Moderate-to-Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+        "overallStatus": "COMPLETED",
+        "startDateStruct": {"date": "2019-03-15", "type": "ACTUAL"},
+        "primaryCompletionDateStruct": {"date": "2020-06-15", "type": "ACTUAL"},
+        "completionDateStruct": {"date": "2020-09-10", "type": "ACTUAL"}
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": ["PHASE3"],
+        "enrollmentInfo": {"count": 708, "type": "ACTUAL"}
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {"name": "Regeneron Pharmaceuticals", "class": "INDUSTRY"}
+      },
+      "descriptionModule": {
+        "briefSummary": "This phase 3 study evaluated dupilumab 300 mg Q2W versus placebo over 52 weeks in adults with moderate-to-severe atopic dermatitis and an inadequate response to topical therapies."
+      },
+      "conditionsModule": {"conditions": ["Atopic Dermatitis"]},
+      "armsInterventionsModule": {
+        "interventions": [
+          {
+            "type": "BIOLOGICAL",
+            "name": "Dupilumab",
+            "description": "300 mg subcutaneous injection every 2 weeks (Q2W) for 52 weeks.",
+            "armGroupLabels": ["Dupilumab Q2W"]
+          },
+          {
+            "type": "OTHER",
+            "name": "Placebo",
+            "description": "Matching volume subcutaneous injection Q2W for 52 weeks.",
+            "armGroupLabels": ["Placebo"]
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n  * Adults ≥18 years of age\n  * Chronic atopic dermatitis diagnosis for ≥3 years\n  * IGA score ≥3 at screening and baseline\n  * EASI ≥16 at screening and baseline\n  * Inadequate response to topical corticosteroids in the past year\n\nExclusion Criteria:\n\n  * Active infection requiring systemic treatment within 2 weeks of baseline\n  * Prior use of dupilumab or other biologic therapies for AD\n  * Use of systemic immunosuppressants within 4 weeks of baseline",
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "N/A"
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Proportion of Participants With IGA 0 or 1 at Week 16",
+            "description": "Investigator Global Assessment (IGA) score of 0 (clear) or 1 (almost clear) on a 5-point scale (0–4).",
+            "timeFrame": "Week 16"
+          },
+          {
+            "measure": "Proportion of Participants With EASI-75 at Week 16",
+            "description": "≥75% improvement from baseline in the Eczema Area and Severity Index (EASI) score.",
+            "timeFrame": "Week 16"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Change From Baseline in Pruritus NRS Score at Week 16",
+            "description": "Numeric Rating Scale (0=no itch, 10=worst imaginable itch).",
+            "timeFrame": "Baseline, Week 16"
+          },
+          {
+            "measure": "Proportion of Participants With SCORAD-50 at Week 16",
+            "timeFrame": "Week 16"
+          }
+        ]
+      }
+    },
+    "resultsSection": {
+      "participantFlowModule": {
+        "groups": [
+          {"id": "FG000", "title": "Dupilumab Q2W"},
+          {"id": "FG001", "title": "Placebo"}
+        ]
+      },
+      "outcomeMeasuresModule": {
+        "outcomeMeasures": [
+          {
+            "type": "PRIMARY",
+            "title": "Proportion of Participants With IGA 0 or 1 at Week 16",
+            "groups": [
+              {"id": "OG000", "title": "Dupilumab Q2W"},
+              {"id": "OG001", "title": "Placebo"}
+            ],
+            "classes": [
+              {
+                "categories": [
+                  {
+                    "measurements": [
+                      {"groupId": "OG000", "value": "36.1"},
+                      {"groupId": "OG001", "value": "8.5"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
