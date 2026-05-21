@@ -8,6 +8,11 @@ dependencies = [
     "structlog>=24.0",
     "pydantic>=2.0",
     "python-dotenv>=1.0",
+    "voyageai>=0.2.3",
+    "psycopg[binary]>=3.1",
+    "pgvector>=0.3",
+    "numpy>=1.24",
+    "anthropic>=0.40",
 ]
 
 [build-system]
@@ -43,3 +48,4 @@ ignore = ["ANN401"]  # allow Any in typed dicts from external APIs
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["integration: requires Docker (real pgvector container)"]
